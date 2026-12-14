@@ -1,0 +1,8 @@
+fin-sentiment-eval
+
+This project includes code from ProsusAI/finBERT (https://github.com/ProsusAI/finBERT),
+licensed under the Apache License, Version 2.0 (see LICENSE). The upstream licensing notice is
+kept in README.upstream.md.
+
+Changes: added the experiments/ package, the tests/ directory and a new README.md. The files
+under finbert/, scripts/, notebooks/ and the Docker and environment files are unmodified.
